@@ -8,7 +8,7 @@
 
 以下是打包好的所有工具，先了解各自【用途】和【怎么用】：
 
-### 2.1 FlClash 代理工具
+### 1.1.1 FlClash 代理工具
 
 位置：1.准备文件清单\FlClash代理工具.exe
 
@@ -16,7 +16,7 @@
 
 怎么用：双击安装，打开后开启"系统代理"（网络直连顺畅可不用）
 
-### 2.2 OpCore-Simplify 自动 EFI 工具
+### 1.1.2 OpCore-Simplify 自动 EFI 工具
 
 位置：2.EFI制作\OpCore-Simplify\
 
@@ -24,7 +24,7 @@
 
 怎么用：右键里面的 OpCore-Simplify.bat → 以管理员身份运行（详见第二部分）
 
-### 2.3 Python 解释器
+### 1.1.3 Python 解释器
 
 位置：2.EFI制作\Python安装包.exe
 
@@ -32,7 +32,7 @@
 
 怎么用：双击安装，务必勾选 "Add python.exe to PATH"
 
-### 2.4 iasl（ACPI 编译器）
+### 1.1.4 iasl（ACPI 编译器）
 
 位置：2.EFI制作\iasl-win\
 
@@ -40,7 +40,7 @@
 
 怎么用：把里面的 iasl.exe 复制到 OpCore-Simplify\Scripts\ 目录（详见第二部分）
 
-### 2.5 Hardware-Sniffer-CLI（硬件检测工具）
+### 1.1.5 Hardware-Sniffer-CLI（硬件检测工具）
 
 位置：2.EFI制作\Hardware-Sniffer-CLI.exe
 
@@ -48,7 +48,7 @@
 
 怎么用：复制到 OpCore-Simplify\Scripts\ 目录（详见第二部分）
 
-### 2.6 macOS 完整镜像（示例为 Big Sur）
+### 1.1.6 macOS 完整镜像（示例为 Big Sur）
 
 位置：3.系统镜像\macOS-BigSur完整镜像.dmg
 
@@ -58,7 +58,7 @@
 
 说明：装其他版本请自行下载对应镜像（见第三部分）
 
-### 2.7 macrecovery 恢复镜像下载脚本
+### 1.1.7 macrecovery 恢复镜像下载脚本
 
 位置：3.系统镜像\macrecovery.py
 
@@ -66,7 +66,7 @@
 
 怎么用：在 cmd 里用 python 运行（详见第三部分）
 
-### 2.8 balenaEtcher 写盘工具
+### 1.1.8 balenaEtcher 写盘工具
 
 位置：4.系统盘制作\balenaEtcher-Windows.exe（Windows 版）
 
@@ -76,7 +76,7 @@
 
 怎么用：双击安装并打开，选择镜像 + 选 U 盘 → Flash（详见第四部分）
 
-### 2.9 DiskGenius 分区工具
+### 1.1.9 DiskGenius 分区工具
 
 位置：4.系统盘制作\DiskGenius分区工具\DiskGenius.exe
 
@@ -84,7 +84,7 @@
 
 怎么用：双击 DiskGenius.exe 运行
 
-### 2.10 【额外需要自备的东西】
+### 1.1.10 【额外需要自备的东西】
 
 - 一个 ≥16GB 的 U 盘（会格式化，先备份数据）
 
@@ -96,12 +96,12 @@
 >
 > 它检测的是"运行它的那台机器"的硬件，在别的机器上跑会生成错误 EFI。
 
-### 2.1 【第一步：安装 Python】
+### 1.2.1 【第一步：安装 Python】
 
 - 双击 2.EFI制作\Python安装包.exe
 - 安装界面务必勾选 "Add python.exe to PATH"
 - 安装完成后，Win+R 输入 cmd，输入 python --version 验证
-### 2.2 【第二步：安装 certifi 模块】
+### 1.2.2 【第二步：安装 certifi 模块】
 
 Win+R 输入 cmd 回车打开命令提示符，输入：
 
@@ -109,7 +109,7 @@ Win+R 输入 cmd 回车打开命令提示符，输入：
 python -m pip install certifi
 ```
 
-### 2.3 【第三步：放置依赖】
+### 1.2.3 【第三步：放置依赖】
 
 - 把 2.EFI制作\iasl-win\ 里的 iasl.exe 复制到：
 2.EFI制作\OpCore-Simplify\Scripts\ 目录
@@ -119,7 +119,7 @@ python -m pip install certifi
 - 把 2.EFI制作\Hardware-Sniffer-CLI.exe 复制到：
 2.EFI制作\OpCore-Simplify\Scripts\ 目录（文件名必须一字不差）
 
-### 2.4 【第四步：运行生成 EFI】
+### 1.2.4 【第四步：运行生成 EFI】
 
 - 右键 2.EFI制作\OpCore-Simplify\OpCore-Simplify.bat → 以管理员身份运行
 - 若提示检查更新 "Do you want to skip the update process?" → 输入 yes 跳过
@@ -137,7 +137,7 @@ python -m pip install certifi
 (5) 出现 "Type AGREE to open the built EFI" → 输入 AGREE
 
 - 把生成的 EFI 文件夹复制到安全位置保存（它在临时目录 ocs_ 开头，易丢失）
-### 2.5 【不同硬件的通用说明】
+### 1.2.5 【不同硬件的通用说明】
 
 · Intel 平台：OpCore-Simplify 直接识别 CPU 与核显，无需额外操作。
 
@@ -159,7 +159,7 @@ python -m pip install certifi
 
 两种方式任选：
 
-### 2.1 【方式 A：完整镜像（推荐，离线安装）】
+### 1.3.1 【方式 A：完整镜像（推荐，离线安装）】
 
 - 已提供 Big Sur 完整镜像：3.系统镜像\macOS-BigSur完整镜像.dmg
 
@@ -167,7 +167,7 @@ python -m pip install certifi
 
 - 优点：安装全程离线，不依赖安装时的网络
 
-### 2.2 【方式 B：恢复镜像（在线安装，体积小）】
+### 1.3.2 【方式 B：恢复镜像（在线安装，体积小）】
 
 - 打开 cmd（Win+R 输入 cmd 回车），用 cd 命令进入 3.系统镜像 目录，
 
@@ -194,7 +194,7 @@ python macrecovery.py -b <board-id> -m 00000000000000000 download
 
 - 缺点：安装时要联网下载 12GB 完整系统
 
-### 2.3 【版本选择建议（按核显上限）】
+### 1.3.3 【版本选择建议（按核显上限）】
 
 · 更老核显（HD4000 及以前）：装 Catalina（10.15）或更早
 
@@ -206,14 +206,14 @@ python macrecovery.py -b <board-id> -m 00000000000000000 download
 
 ## 1.4 系统盘制作
 
-### 2.1 【方式 A：完整镜像法（balenaEtcher）】
+### 1.4.1 【方式 A：完整镜像法（balenaEtcher）】
 
 - 安装并打开 4.系统盘制作\balenaEtcher-Windows.exe
 - Flash from file → 选择完整镜像 .dmg
 - Select target → 选择 U 盘（务必认准 U 盘，别选硬盘！）
 - Flash! 写入（约 15-20 分钟）
 - 写完后 U 盘被清空，需重新把生成的 EFI 文件夹拷入（见下方"放置 EFI"）
-### 2.2 【方式 B：恢复镜像法（手动 FAT32）】
+### 1.4.2 【方式 B：恢复镜像法（手动 FAT32）】
 
 - 用 DiskGenius 格式化 U 盘为单个 FAT32 分区
 - 把下载好的 BaseSystem.dmg + BaseSystem.chunklist 放到 U 盘根目录的
@@ -232,7 +232,7 @@ U盘:\
     └─ OC\
 ```
 
-### 2.3 【重要：U 盘分区表尽量用 MBR】
+### 1.4.3 【重要：U 盘分区表尽量用 MBR】
 
 - balenaEtcher 烧录后 U 盘默认是 GPT 分区表，部分老主板可能无法启动
 
@@ -242,7 +242,7 @@ U盘:\
 
 - 完整镜像烧录后 Windows 看不到 U 盘是正常的（macOS 格式 Windows 读不了）
 
-### 2.4 【放置 EFI】
+### 1.4.4 【放置 EFI】
 
 - 完整镜像法：烧录后用 DiskGenius 打开 U 盘，找到约 200MB 的 FAT32(ESP)
 
@@ -268,7 +268,7 @@ U盘:\
 
 ## 1.6 启动装机（单系统和双系统）
 
-### 2.1 【通用启动步骤】
+### 1.6.1 【通用启动步骤】
 
 - 插 U 盘、插网线（恢复法需要）、插电源
 - 开机狂按 F7（或 F12）进启动菜单
@@ -277,7 +277,7 @@ U盘:\
 "Install macOS ..."（完整镜像法）
 
 - 等待加载，出现苹果 logo + 进度条是正常
-### 2.2 【单系统（整个硬盘都装 macOS）】
+### 1.6.2 【单系统（整个硬盘都装 macOS）】
 
 - 进入安装器后选"磁盘工具"
 - 左上角菜单"显示"→"显示所有设备"
@@ -291,7 +291,7 @@ U盘:\
 
 - 抹掉完成，退出磁盘工具
 - 点"重新安装 macOS"→ 选 Macintosh HD → 开始安装
-### 2.3 【双系统（保留 Windows + 装 macOS）】
+### 1.6.3 【双系统（保留 Windows + 装 macOS）】
 
 > **★ 关键**：macOS 无法缩小 NTFS（Windows）分区，必须先回 Windows 缩盘：
 
@@ -303,7 +303,7 @@ U盘:\
 - 磁盘工具 → 把未分配空间抹成 APFS（名称随意，如 Macintosh HD）
 - 重新安装 macOS → 选该 APFS 分区安装
 - 装完后开机用 OpenCore 菜单选择进 Windows 还是 macOS
-### 2.4 【安装过程注意事项】
+### 1.6.4 【安装过程注意事项】
 
 - 恢复法需在线下载 12GB，时间取决于网速，保持网络+电源连接
 
@@ -313,7 +313,7 @@ U盘:\
 
 ## 1.7 排错（常见问题）
 
-### 2.1 【U 盘无法启动，一直进 Windows】
+### 1.7.1 【U 盘无法启动，一直进 Windows】
 
 - 检查是否选带 UEFI 前缀的启动项
 
@@ -323,7 +323,7 @@ U盘:\
 
 - 换 USB 2.0 口试试
 
-### 2.2 【花屏 / 黑屏 / 白苹果后画面乱】
+### 1.7.2 【花屏 / 黑屏 / 白苹果后画面乱】
 
 核显 framebuffer 参数与屏幕不匹配，排查顺序：
 
@@ -349,27 +349,27 @@ e. 花屏若只在恢复界面、文字看不清但能点击，说明系统已�
 
 是渲染问题，按上面调参数
 
-### 2.3 【OpCore-Simplify 报 No module named 'certifi'】
+### 1.7.3 【OpCore-Simplify 报 No module named 'certifi'】
 
 → 安装 certifi（见第二部分第二步）
 
-### 2.4 【OpCore-Simplify 报 Could not locate or download iasl】
+### 1.7.4 【OpCore-Simplify 报 Could not locate or download iasl】
 
 → 手动下载 iasl.exe 放到 Scripts 目录（见第二部分第三步）
 
-### 2.5 【OpCore-Simplify 下载 Hardware Sniffer 超时】
+### 1.7.5 【OpCore-Simplify 下载 Hardware Sniffer 超时】
 
 → 手动下载 Hardware-Sniffer-CLI.exe 放到 Scripts 目录
 
-### 2.6 【OpCore-Simplify 报 HTTP Error 429 / 连接超时】
+### 1.7.6 【OpCore-Simplify 报 HTTP Error 429 / 连接超时】
 
 → GitHub 被限流，开 FlClash 代理或跳过更新检查（输入 yes）
 
-### 2.7 【下载 macOS 镜像太慢 / 中断】
+### 1.7.7 【下载 macOS 镜像太慢 / 中断】
 
 → 开 FlClash 代理走全局模式重下
 
-### 2.8 【Build EFI 时补丁报错 No unique pad found】
+### 1.7.8 【Build EFI 时补丁报错 No unique pad found】
 
 → 某 ACPI 补丁在 DSDT 里找不到补丁位置，是工具兼容问题。
 
@@ -377,15 +377,15 @@ e. 花屏若只在恢复界面、文字看不清但能点击，说明系统已�
 
 （如 FixHPET）从 [*] 切换成 [ ] 关闭，再重新 Build
 
-### 2.9 【抹盘时找不到物理磁盘】
+### 1.7.9 【抹盘时找不到物理磁盘】
 
 → 磁盘工具左上角"显示"→"显示所有设备"
 
-### 2.10 【装完没声音】
+### 1.7.10 【装完没声音】
 
 → 换声卡 layout-id（Codec Layout 数字），逐个试
 
-### 2.11 【装完没网 / 无线不可用】
+### 1.7.11 【装完没网 / 无线不可用】
 
 → 有线网卡加 RealtekRTL8111.kext
 
@@ -393,7 +393,7 @@ e. 花屏若只在恢复界面、文字看不清但能点击，说明系统已�
 
 Intel 无线网卡用 AirportItlwm 驱动（AirDrop 不可用）
 
-### 2.12 【提示需要 USB 映射】
+### 1.7.12 【提示需要 USB 映射】
 
 → 装完系统后用 USBToolBox 做 USB 映射，属安装后优化，可后做
 

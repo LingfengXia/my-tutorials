@@ -1,6 +1,8 @@
 # 关闭 Microsoft Defender
 
-资料来源：用户提供的《Win11永久关闭Microsoft Defender教程.txt》（整理自B站视频BV1TTcBe2E9t，UP主：红头发蓝胖子）。原教程采用手动操作，无需安装第三方工具；先关闭 `篡改防护`，再设置注册表策略，重启后验证。
+本章按关闭篡改防护、修改注册表、重启验证依次整理，全程手动操作、无需第三方工具。Windows Defender 有时会干扰程序正常运行、占用系统资源导致性能下降，关闭后可提升系统流畅度。资料来源：用户提供的教程及以下视频。
+
+<https://www.bilibili.com/video/BV1TTcBe2E9t/>
 
 ## 1. 操作前准备
 

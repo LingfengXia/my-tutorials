@@ -1,6 +1,6 @@
 # 浏览器脚本与常用软件
 
-## 1.1 油猴脚本
+## 1. 油猴脚本
 
 - TimerHooker（就是加速）。
 - 百度网盘 Svip 会员破解青春版。
@@ -8,13 +8,13 @@
 - 百度网盘千千下载助手。
 - 文库下载器。
 
-## 1.2 Edge 浏览器脚本
+## 2. Edge 浏览器脚本
 
 - Tampermonkey（油猴）。
 - iTab 新标签页。
 - Zotero Connector。
 
-## 1.3 Microsoft Store 应用安装
+## 3. Microsoft Store 应用安装
 
 1. Translucent TB（任务栏透明）。
 2. Loaf（摸鱼）。

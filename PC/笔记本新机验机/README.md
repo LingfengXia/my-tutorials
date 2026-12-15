@@ -2,7 +2,7 @@
 
 本章按检查机身、下载图吧工具箱、核对硬件、屏幕/磁盘/外设检测、烤机依次整理。资料来源：用户提供的教程及以下视频。
 
-[视频链接](https://www.bilibili.com/video/BV1Ga411g7BA/)
+<https://www.bilibili.com/video/BV1Ga411g7BA/>
 
 ## 1. 检查机身
 
@@ -10,9 +10,9 @@
 
 ## 2. 下载图吧工具箱
 
-- [官网](http://www.tbtool.cn/)（进不去时用备用链接）
-- [备用官网](https://tubatool.com.cn/?lang=ZH)
-- [百度网盘](https://pan.baidu.com/s/1aAo_O2B5QLGe_IZ1Fpc4Mw?pwd=1958)  提取码：`1958`
+- 官网：<http://www.tbtool.cn/>（进不去时用备用链接）
+- 备用官网：<https://tubatool.com.cn/?lang=ZH>
+- 百度网盘：<https://pan.baidu.com/s/1aAo_O2B5QLGe_IZ1Fpc4Mw?pwd=1958>  提取码：`1958`
 
 > 官网版本无广告、无捆绑；工具箱里个别工具是盗版（破解版），别乱整。安装流程见 UP 主前一个视频（无需 U 盘，官网下载即可）。
 

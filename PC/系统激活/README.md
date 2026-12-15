@@ -3,7 +3,7 @@
 ## 1. 终端激活
 
 1. 右击“Win”图标。
-2. Windows 10 打开“Power shell”，Windows 11 打开“终端管理员”。
+2. Windows 10 打开“Power shell / Power shell（管理员）”，Windows 11 打开“终端 / 终端管理员”。
 3. 三种方法（依次试）：
 
 **第一类：**

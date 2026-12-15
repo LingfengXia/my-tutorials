@@ -20,7 +20,7 @@ U 盘里原有的数据会被清空，先拷出来。
 
 系统镜像。
 
-去 next.itellyou.cn（MSDN 我告诉你）下载官方原版 ISO。
+去 <http://next.itellyou.cn/>（MSDN 我告诉你）下载官方原版 ISO；备用网盘 <https://pan.quark.cn/s/aa5279be52d0?pwd=YL7t>  提取码：`YL7t`。
 
 家庭/公司用建议“Windows 10/11 专业版”。
 
@@ -40,7 +40,7 @@ U 盘里原有的数据会被清空，先拷出来。
 
 第一步：制作微 PE 启动盘。
 
-1. 下载微 PE 工具箱（`WePE_64.exe`）。官网版本无广告、无捆绑，不要用来路不明的“修改版 PE”。
+1. 下载微 PE 工具箱（`WePE_64.exe`）：夸克网盘 <https://pan.quark.cn/s/71dfe5a5c428?pwd=EZWj>  提取码：`EZWj`。官网版本无广告、无捆绑，不要用来路不明的“修改版 PE”。
 
 2. 插入 U 盘（16GB 以上），双击 `WePE_64.exe`，点右下角的 U 盘图标“安装 PE 到 U 盘”。
 
@@ -557,7 +557,7 @@ Q8：双系统能一起克隆吗？
 
 系统镜像。
 
-去 next.itellyou.cn（MSDN 我告诉你）下载官方原版 ISO。
+去 <http://next.itellyou.cn/>（MSDN 我告诉你）下载官方原版 ISO；备用网盘 <https://pan.quark.cn/s/aa5279be52d0?pwd=YL7t>  提取码：`YL7t`。
 
 推荐 Windows 10/11 专业版（企业版对 WTG 支持更好，但个人用专业版足够）。
 
@@ -716,16 +716,6 @@ WTG 适合“借用别人电脑”的场景，长期用还是内置硬盘稳。
 系统镜像请用官方原版，第三方“精简版/优化版”可能被植入后门。
 
 激活工具来源复杂，涉及版权风险，请自行斟酌。
-
-
-## 下载
-
-| 内容 | 地址 |
-|------|------|
-| Windows 镜像文件 | <https://pan.quark.cn/s/aa5279be52d0?pwd=YL7t>  提取码：`YL7t` |
-| 微 PE（WePE） | <https://pan.quark.cn/s/71dfe5a5c428?pwd=EZWj>  提取码：`EZWj` |
-
-> 链接失效时请在 Issues 留言。
 
 ## 免责声明
 

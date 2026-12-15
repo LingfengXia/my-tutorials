@@ -6,6 +6,8 @@
 
 <https://www.bilibili.com/video/BV1ydxPeGEzX/>
 
+本文涉及的工具包（GPU-Z、GOP 更新工具、nvflash、Atiflash 等）下载：夸克网盘 <https://pan.quark.cn/s/91a286499657?pwd=wxjQ>  提取码：`wxjQ`。
+
 ## 1. 通用准备
 
 确认你有“退路”。
@@ -272,14 +274,6 @@ Q6：为什么一定要备份原 BIOS？
 因为它是你唯一的“后悔药”。刷坏了、想回退、想对比，都靠它。
 
 备份三份，别嫌麻烦。
-
-## 下载
-
-| 来源 | 地址 |
-|------|------|
-| 夸克网盘 | <https://pan.quark.cn/s/91a286499657?pwd=wxjQ>  提取码：`wxjQ` |
-
-> 链接失效时请在 Issues 留言。
 
 ## 免责声明
 

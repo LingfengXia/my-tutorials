@@ -6,7 +6,7 @@
 
 ## 1. 准备文件清单
 
-以下是打包好的所有工具，先了解各自【用途】和【怎么用】：
+以下是打包好的所有工具（夸克网盘 <https://pan.quark.cn/s/1a5e2f46488c?pwd=Zna6>  提取码：`Zna6`），先了解各自【用途】和【怎么用】：
 
 ### 1.1 FlClash 代理工具
 
@@ -423,15 +423,6 @@ Intel 无线网卡用 AirportItlwm 驱动（AirDrop 不可用）
 - Python：<https://www.python.org/downloads/>
 
 祝安装顺利！
-
-
-## 下载
-
-| 来源 | 地址 |
-|------|------|
-| 夸克网盘 | <https://pan.quark.cn/s/1a5e2f46488c?pwd=Zna6>  提取码：`Zna6` |
-
-> 链接失效时请在 Issues 留言。
 
 ## 免责声明
 

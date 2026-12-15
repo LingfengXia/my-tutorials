@@ -54,6 +54,8 @@ Moonlight（月光）＝ 装在你手上用来玩的那台设备上的客户端�
 
 ### 3.1 主机端 Sunshine 安装
 
+整套工具包（Sunshine、Moonlight 各版本、魔改版、DDNS-Go 等）下载：夸克网盘 <https://pan.quark.cn/s/ec9c44514e09?pwd=WmMh>  提取码：`WmMh`。
+
 双击 `Sunshine.v2026.0108.WindowsInstaller.exe`（官方原版）；想直接用魔改版就装 `2024.9.5版本Sunshine .exe`（文件名里.exe 前有一个空格，别改文件名，否则某些脚本会找不到）。
 
 一路 `Next`，安装目录默认即可，安装完成后会提示重启（建议重启）。
@@ -281,15 +283,6 @@ Moonlight 里可以设置“手柄独占”。
 公网暴露前：强密码 + 只开必要端口 + 定期更新 Sunshine。
 
 魔改版客户端只从可信来源获取，安装时看清权限。
-
-
-## 下载
-
-| 来源 | 地址 |
-|------|------|
-| 夸克网盘 | <https://pan.quark.cn/s/ec9c44514e09?pwd=WmMh>  提取码：`WmMh` |
-
-> 链接失效时请在 Issues 留言。
 
 ## 免责声明
 

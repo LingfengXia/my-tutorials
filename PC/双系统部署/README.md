@@ -6,7 +6,7 @@
 2. 下载系统镜像文件：
    - MSDN 我告诉你：<https://next.itellyou.cn/>
    - 百度网盘（备用）。
-3. 下载 Win to go：<https://bbs.luobotou.org/thread-761-1-1.html>
+3. 下载 Win to go：<https://bbs.luobotou.org/thread-761-1-1.html>；备用网盘 <https://pan.quark.cn/s/a4cabd9a9360?pwd=d3dP>  提取码：`d3dP`。
 4. 下载 Windows 激活软件（不一定用得到）：<https://www.lanzouw.com/iyBy1v0mnmd>
 5. 解压 Win to go 压缩包。
 6. 点击 `wtga5610` → 点击 `WTGA` → 双击 `wintogo.exe`。
@@ -35,15 +35,6 @@
 9. 点击“常规”，勾选“有选择的启动”下子选项“加载系统服务”和“加载启动项”（默认勾选）。
 10. 点击“引导”（能看到新装的系统表示安装成功），“超时”处改为“3秒”。
 11. 重启，选择新系统，完成安装。
-
-
-## 下载
-
-| 内容 | 地址 |
-|------|------|
-| WinToGo 工具 | <https://pan.quark.cn/s/a4cabd9a9360?pwd=d3dP>  提取码：`d3dP` |
-
-> 链接失效时请在 Issues 留言。
 
 ## 免责声明
 

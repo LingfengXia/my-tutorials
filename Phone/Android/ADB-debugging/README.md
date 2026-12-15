@@ -12,7 +12,7 @@ ADB（Android Debug Bridge）是安卓官方的调试通道。在手机未解锁
 
 以下操作以 Windows 为例，手机以小米、红米机型为例，其他品牌仅个别菜单名称不同。
 
-1. 下载 Google 官方 platform-tools 压缩包（官方地址与备用网盘地址见下方「下载」）。
+1. 下载 Google 官方 platform-tools 压缩包：官方 <https://dl.google.com/android/repository/platform-tools-latest-windows.zip>，备用网盘 <https://pan.quark.cn/s/595d07c0d324?pwd=KGpi>  提取码：`KGpi`。
 2. 解压到路径不含中文与空格的目录，例如 `D:\platform-tools`。
 3. 手机进入“设置 → 我的设备 → 全部参数与信息”，连续点击“OS 版本”7 次，开启开发者选项。
 4. 进入“更多设置 → 开发者选项”，打开“USB 调试”。
@@ -80,15 +80,6 @@ ADB（Android Debug Bridge）是安卓官方的调试通道。在手机未解锁
 5. **报 INSTALL_FAILED_UPDATE_INCOMPATIBLE**：安装包签名与已安装版本不一致，只能卸载后重装。
 6. **报 INSTALL_FAILED_OLDER_SDK**：安装包 targetSdk 过低，追加 `--bypass-low-target-sdk-block` 参数。
 7. **中文路径报 cannot open**：ADB 对非 ASCII 路径存在编码问题，改为英文路径后重试。
-
-## 下载
-
-| 来源 | 地址 |
-|------|------|
-| 官方（首选） | <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> |
-| 备用（夸克网盘） | <https://pan.quark.cn/s/595d07c0d324?pwd=KGpi>  提取码：`KGpi` |
-
-> 官方链接失效时，请使用备用网盘地址。
 
 ## 免责声明
 

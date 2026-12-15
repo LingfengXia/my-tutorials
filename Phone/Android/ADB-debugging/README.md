@@ -85,8 +85,8 @@ ADB（Android Debug Bridge）是安卓官方的调试通道。在手机未解锁
 
 | 来源 | 地址 |
 |------|------|
-| 官方（首选） | https://dl.google.com/android/repository/platform-tools-latest-windows.zip |
-| 备用（夸克网盘） | https://pan.quark.cn/s/595d07c0d324?pwd=KGpi  提取码：`KGpi` |
+| 官方（首选） | <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> |
+| 备用（夸克网盘） | <https://pan.quark.cn/s/595d07c0d324?pwd=KGpi>  提取码：`KGpi` |
 
 > 官方链接失效时，请使用备用网盘地址。
 

@@ -10,7 +10,7 @@ Shizuku 是一个权限中间人。它借助系统的“无线调试”通道启
 
 ## 2. 安装准备
 
-1. 访问官网 https://shizuku.rikka.app 下载安装包；或到 GitHub Releases 页面下载：https://github.com/RikkaApps/Shizuku/releases
+1. 访问官网 <https://shizuku.rikka.app> 下载安装包；或到 GitHub Releases 页面下载：<https://github.com/RikkaApps/Shizuku/releases>
 2. 完成安装。包名为 `moe.shizuku.privileged.api`；酷安同样可以搜到，认准作者 Rikka。
 3. 在“更多设置 → 开发者选项”中打开“USB 调试”。
 4. 继续打开“无线调试”。无线调试是系统功能，需要 Android 11 及以上。
@@ -71,8 +71,8 @@ Shizuku 运行期间无线调试保持开启，相当于在同一网络内暴露
 
 | 来源 | 地址 |
 |------|------|
-| 官网（首选） | https://shizuku.rikka.app |
-| 备用（夸克网盘） | https://pan.quark.cn/s/bc787c61fdc7?pwd=p7nF  提取码：`p7nF` |
+| 官网（首选） | <https://shizuku.rikka.app> |
+| 备用（夸克网盘） | <https://pan.quark.cn/s/bc787c61fdc7?pwd=p7nF>  提取码：`p7nF` |
 
 > 官方链接失效时，请使用备用网盘地址。
 

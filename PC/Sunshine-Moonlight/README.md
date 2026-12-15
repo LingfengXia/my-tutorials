@@ -2,7 +2,7 @@
 
 本章按准备、局域网配对、虚拟显示器、第三方版本、公网串流和DDNS依次整理。先验证局域网，再配置远程访问；公网使用时设置强密码并仅开放必要端口。资料来源：用户提供的教程及以下视频。
 
-`https://www.bilibili.com/video/BV13i421r7Ff/`
+<https://www.bilibili.com/video/BV13i421r7Ff/>
 
 ## 1. 串流原理与软件分工
 
@@ -58,7 +58,7 @@ Moonlight（月光）＝ 装在你手上用来玩的那台设备上的客户端�
 
 一路 `Next`，安装目录默认即可，安装完成后会提示重启（建议重启）。
 
-装完系统托盘会出现 Sunshine 图标，右键 → Open Sunshine（或浏览器手动打开 `https://localhost:47990` ）。
+装完系统托盘会出现 Sunshine 图标，右键 → Open Sunshine（或浏览器手动打开 <https://localhost:47990> ）。
 
 首次打开是 HTTPS 自签证书，浏览器会警告“不安全”→点“高级”→“继续前往”。
 
@@ -148,7 +148,7 @@ iOS：按 `IOS 砖家版Moonlight 下载教程链接.txt` 里的说明装。
 
 中文界面、更多编码参数可调。
 
-安装方式：先卸载官方版（避免服务冲突）→ 双击安装 → 同样是`https://localhost:47990` 后台 → 重新配对一次客户端即可。
+安装方式：先卸载官方版（避免服务冲突）→ 双击安装 → 同样是<https://localhost:47990> 后台 → 重新配对一次客户端即可。
 
 ### 5.2 安卓端 Moonlight
 
@@ -287,7 +287,7 @@ Moonlight 里可以设置“手柄独占”。
 
 | 来源 | 地址 |
 |------|------|
-| 夸克网盘 | https://pan.quark.cn/s/ec9c44514e09?pwd=WmMh  提取码：`WmMh` |
+| 夸克网盘 | <https://pan.quark.cn/s/ec9c44514e09?pwd=WmMh>  提取码：`WmMh` |
 
 > 链接失效时请在 Issues 留言。
 

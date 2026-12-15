@@ -2,9 +2,9 @@
 
 先让系统识别CMP30HX，再按原教程解锁PCIe 2.0，最后指定默认GPU。无头卡需要核显或另一张亮机卡输出画面；工具可能修改系统安全与驱动设置，操作前应备份并核对实际版本。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV15f421R7Rf/
+<https://www.bilibili.com/video/BV15f421R7Rf/>
 
-https://www.bilibili.com/video/BV1jNny6gEVk/
+<https://www.bilibili.com/video/BV1jNny6gEVk/>
 
 ## 1. 工作原理
 
@@ -234,7 +234,7 @@ Q6：跑分/带宽正常，但玩起来还是不满意？
 
 | 来源 | 地址 |
 |------|------|
-| 夸克网盘 | https://pan.quark.cn/s/91a286499657?pwd=wxjQ  提取码：`wxjQ` |
+| 夸克网盘 | <https://pan.quark.cn/s/91a286499657?pwd=wxjQ>  提取码：`wxjQ` |
 
 > 链接失效时请在 Issues 留言。
 

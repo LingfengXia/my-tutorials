@@ -21,7 +21,7 @@
 3. Twinkle Tray：Brightness Slider（亮度调节）。
 4. QuickLook（预览文件）。
    - 添加插件：右键软件 → 获取新插件。
-   - 插件地址：https://github.com/QL-Win/QuickLook/wiki/Available-Plugins（内含使用教程）。
+   - 插件地址：<https://github.com/QL-Win/QuickLook/wiki/Available-Plugins>（内含使用教程）。
    - 网盘下载插件，左键选中插件，按“空格”，点击“Click here to install this plugin”，然后重启软件。
 5. Snipaste（截图、贴图）。
 

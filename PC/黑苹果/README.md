@@ -408,19 +408,19 @@ Intel 无线网卡用 AirportItlwm 驱动（AirDrop 不可用）
 - OpenCore 从 U 盘搬到硬盘 EFI 分区，实现免 U 盘启动
 ## 9. 附：核心工具官方来源（联网下载参考，非必须）
 
-- OpCore-Simplify：https://github.com/lzhoang2801/OpCore-Simplify
+- OpCore-Simplify：<https://github.com/lzhoang2801/OpCore-Simplify>
 
-- OpenCore 官方指南：https://dortania.github.io/OpenCore-Install-Guide/
+- OpenCore 官方指南：<https://dortania.github.io/OpenCore-Install-Guide/>
 
-- iasl：https://github.com/acpica/acpica/releases 或
+- iasl：<https://github.com/acpica/acpica/releases> 或
 
-https://github.com/corpnewt/iasl-legacy
+<https://github.com/corpnewt/iasl-legacy>
 
-- Hardware-Sniffer：https://github.com/lzhoang2801/Hardware-Sniffer
+- Hardware-Sniffer：<https://github.com/lzhoang2801/Hardware-Sniffer>
 
-- balenaEtcher：https://www.balena.io/etcher
+- balenaEtcher：<https://www.balena.io/etcher>
 
-- Python：https://www.python.org/downloads/
+- Python：<https://www.python.org/downloads/>
 
 祝安装顺利！
 
@@ -429,7 +429,7 @@ https://github.com/corpnewt/iasl-legacy
 
 | 来源 | 地址 |
 |------|------|
-| 夸克网盘 | https://pan.quark.cn/s/1a5e2f46488c?pwd=Zna6  提取码：`Zna6` |
+| 夸克网盘 | <https://pan.quark.cn/s/1a5e2f46488c?pwd=Zna6>  提取码：`Zna6` |
 
 > 链接失效时请在 Issues 留言。
 

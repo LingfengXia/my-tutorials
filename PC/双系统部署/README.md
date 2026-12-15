@@ -4,10 +4,10 @@
 
 1. 准备一个空白系统盘（可以从其他盘分出来）。
 2. 下载系统镜像文件：
-   - MSDN 我告诉你：https://next.itellyou.cn/
+   - MSDN 我告诉你：<https://next.itellyou.cn/>
    - 百度网盘（备用）。
-3. 下载 Win to go：https://bbs.luobotou.org/thread-761-1-1.html
-4. 下载 Windows 激活软件（不一定用得到）：https://www.lanzouw.com/iyBy1v0mnmd
+3. 下载 Win to go：<https://bbs.luobotou.org/thread-761-1-1.html>
+4. 下载 Windows 激活软件（不一定用得到）：<https://www.lanzouw.com/iyBy1v0mnmd>
 5. 解压 Win to go 压缩包。
 6. 点击 `wtga5610` → 点击 `WTGA` → 双击 `wintogo.exe`。
 7. 部署：
@@ -20,9 +20,9 @@
 
 1. 准备一个空白系统盘（可以从其他盘分出来）。
 2. 下载系统镜像文件：
-   - MSDN 我告诉你：https://next.itellyou.cn/
+   - MSDN 我告诉你：<https://next.itellyou.cn/>
    - 百度网盘（备用）。
-3. 下载图吧工具箱：https://www.tbtool.cn/（默认下载即可）。
+3. 下载图吧工具箱：<https://www.tbtool.cn/>（默认下载即可）。
 4. 打开图吧工具箱，点击“其他工具”，打开 `Dism++x86`。
 5. 点击“工具箱”，点击“系统还原”。
 6. 设定内容：
@@ -41,7 +41,7 @@
 
 | 内容 | 地址 |
 |------|------|
-| WinToGo 工具 | https://pan.quark.cn/s/a4cabd9a9360?pwd=d3dP  提取码：`d3dP` |
+| WinToGo 工具 | <https://pan.quark.cn/s/a4cabd9a9360?pwd=d3dP>  提取码：`d3dP` |
 
 > 链接失效时请在 Issues 留言。
 

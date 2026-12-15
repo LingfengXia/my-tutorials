@@ -2,9 +2,9 @@
 
 先备份原BIOS并准备核显或备用显卡，再区分NVIDIA和AMD的刷写方法。刷写中断可能使显卡无法启动；没有备份或备用显示方案时不宜操作。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV1AP4y1p73K/
+<https://www.bilibili.com/video/BV1AP4y1p73K/>
 
-https://www.bilibili.com/video/BV1ydxPeGEzX/
+<https://www.bilibili.com/video/BV1ydxPeGEzX/>
 
 ## 1. 通用准备
 
@@ -277,7 +277,7 @@ Q6：为什么一定要备份原 BIOS？
 
 | 来源 | 地址 |
 |------|------|
-| 夸克网盘 | https://pan.quark.cn/s/91a286499657?pwd=wxjQ  提取码：`wxjQ` |
+| 夸克网盘 | <https://pan.quark.cn/s/91a286499657?pwd=wxjQ>  提取码：`wxjQ` |
 
 > 链接失效时请在 Issues 留言。
 

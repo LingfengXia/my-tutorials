@@ -2,9 +2,9 @@
 
 本章按安装、界面、汉化、使用和排错整理。超频可能造成系统不稳定，应逐项小幅调整并测试；软件界面以实际版本为准。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV1gM411S7ZN/
+<https://www.bilibili.com/video/BV1gM411S7ZN/>
 
-https://www.bilibili.com/video/BV13g4y1o7UB/
+<https://www.bilibili.com/video/BV13g4y1o7UB/>
 
 ## 1. 软件安装
 
@@ -12,7 +12,7 @@ https://www.bilibili.com/video/BV13g4y1o7UB/
 
 方式一 · 官网（推荐，版本最新）：
 
-https://www.msi.com/Landing/afterburner
+<https://www.msi.com/Landing/afterburner>
 
 方式二 · 视频网盘：
 
@@ -190,7 +190,7 @@ CPU 温度 / CPU 使用率 / 内存使用率帧率（`Framerate`）/ 帧生成�
 
 ### 4.6 1% Low 帧统计
 
-视频地址：https://www.bilibili.com/video/BV13g4y1o7UB/为什么看这个：平均帧率高不代表画面流畅。`1% Low` 是“最差的那 1% 帧”的平均帧率，它低说明会频繁卡顿，比平均帧更能反映实际手感。
+视频地址：<https://www.bilibili.com/video/BV13g4y1o7UB/> 为什么看这个：平均帧率高不代表画面流畅。`1% Low` 是“最差的那 1% 帧”的平均帧率，它低说明会频繁卡顿，比平均帧更能反映实际手感。
 
 小飞机的 OSD 默认只显示实时帧率，`1% Low` 属于“统计值”，必须先打开基准测试模式，并在游戏里手动按快捷键开始/结束统计，才会有数字——所以很多人找不到入口，就以为“开不了”。
 
@@ -255,7 +255,7 @@ Q6：`1% Low` 帧一直是 0，或者根本找不到这个选项？
 
 | 来源 | 地址 |
 |------|------|
-| 夸克网盘 | https://pan.quark.cn/s/ccf2a2ff52b0?pwd=CNb6  提取码：`CNb6` |
+| 夸克网盘 | <https://pan.quark.cn/s/ccf2a2ff52b0?pwd=CNb6>  提取码：`CNb6` |
 
 > 链接失效时请在 Issues 留言。
 

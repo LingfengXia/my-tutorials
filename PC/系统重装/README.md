@@ -4,9 +4,9 @@
 
 本节先准备镜像和启动U盘，再安装Windows并整理硬盘分区。制作U盘和安装系统可能清空目标设备，必须先备份并核对盘符。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV1Z3411k7cq/
+<https://www.bilibili.com/video/BV1Z3411k7cq/>
 
-https://www.bilibili.com/video/BV1DJ411D79y/（P1 官方 ISO 直装 / P2 微 PE 辅助安装）
+<https://www.bilibili.com/video/BV1DJ411D79y/>（P1 官方 ISO 直装 / P2 微 PE 辅助安装）
 
 ### 1.1 准备工作
 
@@ -309,7 +309,7 @@ Q7：U 盘做完变只读/容量变小？
 
 本节适用于换盘而希望保留原系统、软件和设置的情况。克隆会覆盖目标盘，开始前备份数据并确认源盘、目标盘；逐扇区复制要求目标盘不小于源盘总容量，按文件复制则须容纳已用空间。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV1Vu4y1N7wY/
+<https://www.bilibili.com/video/BV1Vu4y1N7wY/>
 
 ### 2.1 准备工作
 
@@ -519,7 +519,7 @@ Q8：双系统能一起克隆吗？
 
 本节把完整Windows部署到移动固态硬盘，便于在不同电脑上启动。制作过程会格式化目标移动盘，先备份并核对容量和型号。资料来源：用户提供的教程及以下视频。
 
-https://www.bilibili.com/video/BV1hP41167BL/
+<https://www.bilibili.com/video/BV1hP41167BL/>
 
 ### 3.1 硬件选型
 
@@ -722,8 +722,8 @@ WTG 适合“借用别人电脑”的场景，长期用还是内置硬盘稳。
 
 | 内容 | 地址 |
 |------|------|
-| Windows 镜像文件 | https://pan.quark.cn/s/aa5279be52d0?pwd=YL7t  提取码：`YL7t` |
-| 微 PE（WePE） | https://pan.quark.cn/s/71dfe5a5c428?pwd=EZWj  提取码：`EZWj` |
+| Windows 镜像文件 | <https://pan.quark.cn/s/aa5279be52d0?pwd=YL7t>  提取码：`YL7t` |
+| 微 PE（WePE） | <https://pan.quark.cn/s/71dfe5a5c428?pwd=EZWj>  提取码：`EZWj` |
 
 > 链接失效时请在 Issues 留言。
 

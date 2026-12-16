@@ -44,7 +44,7 @@ CH341A 编程器 + 1.8V 转接板（新一点的卡 BIOS 芯片是 1.8V，直接
 
 ## 2. Python 环境安装
 
-GOP 更新工具（`GOPupd.bat`）依赖 Python 运行，不管 NVIDIA 还是 AMD 显卡都要先装好。
+GOP 更新工具（`GOPupd.bat`）依赖 Python 运行。
 
 1. 先检测是否已装：打开命令提示符，输入 `python --version`。
    - 能出版本号 → 已经装好了，直接跳到「3. GOP 环境依赖」。
@@ -54,7 +54,7 @@ GOP 更新工具（`GOPupd.bat`）依赖 Python 运行，不管 NVIDIA 还是 AM
 
 ## 3. GOP 环境依赖（colorama）
 
-`GOPupd.bat` 运行时还需要 Python 的 `colorama` 模块，同样与显卡型号无关，NVIDIA 和 AMD 都要装。
+`GOPupd.bat` 运行时还需要 Python 的 `colorama` 模块。
 
 管理员身份打开命令提示符，输入：
 

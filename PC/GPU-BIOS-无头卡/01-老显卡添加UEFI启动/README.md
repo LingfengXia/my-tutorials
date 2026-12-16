@@ -35,7 +35,7 @@ CH341A 编程器 + 1.8V 转接板（新一点的卡 BIOS 芯片是 1.8V，直接
 GOP 更新工具（`GOPupd.bat`）依赖 Python 运行。
 
 1. 先检测是否已装：打开命令提示符，输入 `python --version`。
-   - 能出版本号 → 已经装好了，直接跳到「3. GOP 环境依赖」。
+   - 能出版本号 → 已经装好了，直接跳到 [3. GOP 环境依赖](#3-gop-环境依赖colorama)。
    - 提示“不是内部或外部命令” → 没装，继续下一步。
 2. 安装：运行 Python 目录里的安装包（`python-3.9.x-amd64.exe`），务必勾选 “`Add Python 3.9 to PATH`”，再点 `Install Now`。
 3. 装完检测：重新打开命令提示符，输入 `python --version`，能出版本号即成功。
@@ -54,7 +54,7 @@ pip install colorama
 
 ### 4.1 GOP 微码添加
 
-把「1. 通用准备」导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
+把 [1. 通用准备](#1-通用准备) 导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
 
 1. 把 `xxx_original.rom` 拖到 `GOPupd.bat` 上松手，会弹出命令行窗口。
 2. 询问是否更新 GOP → 输入 `Y` 回车；询问是否备份原 ROM → 输入 `B` 回车（不同版本提示文字略有差异，看清 Y/B 的含义再按）。
@@ -64,7 +64,7 @@ pip install colorama
 
 用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：“`BIOS Version`” 旁边会多出 UEFI 相关标识，有的版本直接显示 “`UEFI`” 打勾。
 
-这一步能过，说明微码加成功了；没变化就是没加上，重做「4.1 GOP 微码添加」步骤。
+这一步能过，说明微码加成功了；没变化就是没加上，重做 [4.1 GOP 微码添加](#41-gop-微码添加) 步骤。
 
 ### 4.3 BIOS 刷写
 
@@ -73,13 +73,14 @@ pip install colorama
 ```
 cd /d C:\nvflash
 nvflash64 --protectoff
-nvflash64 -6 new.rom
+nvflash64 -6 <new.rom>
 ```
 
 参数说明：
 
 - `--protectoff`：解除写保护，老卡必须加。
 - `-6`：强制刷写并校验，新版 `nvflash` 用这个参数。老版本可能要写 `-4 -5 -6`，以程序提示为准。
+- 命令里的 `<new.rom>` 换成你实际的新 rom 文件名。
 
 > 写保护关不掉、刷不进去时：可能是 Win10 版本不兼容，换成 Win7 系统再试；或去 <https://www.techpowerup.com/download/bios-flashing/> 下载其他版本的 `nvflash` 测试（不同版本兼容性不同）。
 
@@ -102,7 +103,7 @@ A 卡的流程和 N 卡类似，但工具链不同：用 `GOP更新工具` 处�
 
 ### 5.1 原 BIOS 导出
 
-打开 `GPU-Z` → 保存显卡 BIOS 为 `xxx_original.rom`（同「1. 通用准备」）。
+打开 `GPU-Z` → 保存显卡 BIOS 为 `xxx_original.rom`（同 [1. 通用准备](#1-通用准备)）。
 
 ### 5.2 UEFI BIOS 生成
 
@@ -116,13 +117,13 @@ A 卡的流程和 N 卡类似，但工具链不同：用 `GOP更新工具` 处�
 cd /
 cd Atiflash
 amdvbflashWin.exe -unlockrom 0
-amdvbflashWin.exe -p -f 0 新BIOS文件名.rom
+amdvbflashWin.exe -p -f 0 <新BIOS文件名.rom>
 ```
 
 参数说明：
 
 - `-unlockrom 0`：解锁 0 号显卡的 ROM 写保护（本地文档里写成 `-unlokrom`，以程序帮助为准）。
-- `-p -f 0 file`：强制刷写 0 号显卡，`file` 换成你的 rom 名。
+- `-p -f 0 file`：强制刷写 0 号显卡，把 `<新BIOS文件名.rom>` 换成你生成的新 rom 文件名。
 
 > 写保护关不掉、刷不进去时：可能是 Win10 版本不兼容，换成 Win7 系统再试；或去 <https://www.techpowerup.com/download/bios-flashing/> 下载其他版本的 `atiflash` 测试（不同版本兼容性不同）。
 

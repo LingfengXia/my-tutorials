@@ -14,7 +14,7 @@
 
 CPU 带核显（Intel 非 F 型号 / AMD APU），或者主板上有第二张能出画面的显卡，刷坏时拔掉坏卡、用核显开机，再刷回来，这是最省事的救砖方式。
 
-### 1.2 备份原 BIOS（最重要的一步）
+### 1.2 备份原 BIOS
 
 打开 `GPU-Z` → 显卡标签页右上角有个“小箭头/软盘”图标（`BIOS Version` 右边）→ 点它 → 保存为 `xxx_original.rom`。存一份到桌面、一份到 U 盘、一份传到网盘，并记下 `GPU-Z` 里的 BIOS 版本号、显存型号/容量，刷完要对照。
 
@@ -52,19 +52,19 @@ pip install colorama
 
 ## 4. NVIDIA 显卡添加 UEFI 启动
 
-### 4.1 GOP 微码添加
+### 4.1 添加 GOP 微码
 
-把 [1. 通用准备](#1-通用准备) 导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
+把 [1.2 备份原 BIOS](#12-备份原-bios) 导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
 
 1. 把 `xxx_original.rom` 拖到 `GOPupd.bat` 上松手，会弹出命令行窗口。
 2. 询问是否更新 GOP → 输入 `Y` 回车；询问是否备份原 ROM → 输入 `B` 回车（不同版本提示文字略有差异，看清 Y/B 的含义再按）。
 3. 窗口跑完后，同目录会多出一个新的 rom 文件（一般叫 `xxx_original_updGOP.rom` 之类，名字带 GOP）。
 
-### 4.2 新 BIOS 验证
+### 4.2 验证新 BIOS
 
 用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：“`BIOS Version`” 旁边会多出 UEFI 相关标识，有的版本直接显示 “`UEFI`” 打勾。
 
-这一步能过，说明微码加成功了；没变化就是没加上，重做 [4.1 GOP 微码添加](#41-gop-微码添加) 步骤。
+这一步能过，说明微码加成功了；没变化就是没加上，重做 [4.1 添加 GOP 微码](#41-添加-gop-微码) 步骤。
 
 ### 4.3 BIOS 刷写
 
@@ -101,13 +101,13 @@ nvflash64 -6 <new.rom>
 
 A 卡的流程和 N 卡类似，但工具链不同：用 `GOP更新工具` 处理 rom，再用 `Atiflash`（`amdvbflashWin.exe`）刷入。以下步骤与 `本地使用文档.txt` 完全一致，并补上了每一步的注意事项。
 
-### 5.1 原 BIOS 导出
+### 5.1 添加 GOP 微码
 
-打开 `GPU-Z` → 保存显卡 BIOS 为 `xxx_original.rom`（同 [1. 通用准备](#1-通用准备)）。
+用 [1.2 备份原 BIOS](#12-备份原-bios) 导出的 `xxx_original.rom`，把它复制到 `GOP更新工具` 文件夹（同时复制一份到 `AMD显卡刷BIOS程序\Atiflash` 备用）。回到 `GOP更新工具` 文件夹，把 `xxx_original.rom` 拖到 `GOPupd.bat` 上，按提示输入 `Y` 回车（确认更新），再输入 `B` 回车（备份原 ROM），同目录生成新的 rom 文件。把这个新 rom 复制到 `AMD显卡刷BIOS程序\Atiflash` 文件夹里。
 
-### 5.2 UEFI BIOS 生成
+### 5.2 验证新 BIOS
 
-把 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹（同时复制一份到 `AMD显卡刷BIOS程序\Atiflash` 备用）。回到 `GOP更新工具` 文件夹，把 `xxx_original.rom` 拖到 `GOPupd.bat` 上，按提示输入 `Y` 回车（确认更新），再输入 `B` 回车（备份原 ROM），同目录生成新的 rom 文件。把这个新 rom 复制到 `AMD显卡刷BIOS程序\Atiflash` 文件夹里。
+用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：“`BIOS Version`” 旁边会多出 UEFI 相关标识，有的版本直接显示 “`UEFI`” 打勾。这一步能过，说明微码加成功了；没变化就是没加上，重做 [5.1 添加 GOP 微码](#51-添加-gop-微码) 步骤。
 
 ### 5.3 BIOS 刷写
 

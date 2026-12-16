@@ -78,9 +78,9 @@ nvflash64 -6 <new.rom>
 
 参数说明：
 
-- `--protectoff`：解除写保护，老卡必须加。
-- `-6`：强制刷写并校验，新版 `nvflash` 用这个参数。老版本可能要写 `-4 -5 -6`，以程序提示为准。
-- 命令里的 `<new.rom>` 换成你实际的新 rom 文件名。
+1. `--protectoff`：解除写保护，老卡必须加。
+2. `-6`：强制刷写并校验，新版 `nvflash` 用这个参数。老版本可能要写 `-4 -5 -6`，以程序提示为准。
+3. 命令里的 `<new.rom>` 换成你实际的新 rom 文件名。
 
 > 写保护关不掉、刷不进去时：可能是 Win10 版本不兼容，换成 Win7 系统再试；或去 <https://www.techpowerup.com/download/bios-flashing/> 下载其他版本的 `nvflash` 测试（不同版本兼容性不同）。
 
@@ -92,8 +92,8 @@ nvflash64 -6 <new.rom>
 
 常见报错：
 
-- “`No NVIDIA display adapters found`” → 没管理员权限，或者显卡被驱动占用，进安全模式再刷。
-- “`Invalid firmware image`” → rom 文件不对（型号/容量不匹配），换回自己的原 BIOS 重做。
+1. “`No NVIDIA display adapters found`” → 没管理员权限，或者显卡被驱动占用，进安全模式再刷。
+2. “`Invalid firmware image`” → rom 文件不对（型号/容量不匹配），换回自己的原 BIOS 重做。
 
 > 刷到一半报错 → 千万别重启，重新执行一次刷写命令。
 
@@ -122,8 +122,8 @@ amdvbflashWin.exe -p -f 0 <新BIOS文件名.rom>
 
 参数说明：
 
-- `-unlockrom 0`：解锁 0 号显卡的 ROM 写保护（本地文档里写成 `-unlokrom`，以程序帮助为准）。
-- `-p -f 0 file`：强制刷写 0 号显卡，把 `<新BIOS文件名.rom>` 换成你生成的新 rom 文件名。
+1. `-unlockrom 0`：解锁 0 号显卡的 ROM 写保护（本地文档里写成 `-unlokrom`，以程序帮助为准）。
+2. `-p -f 0 file`：强制刷写 0 号显卡，把 `<新BIOS文件名.rom>` 换成你生成的新 rom 文件名。
 
 > 写保护关不掉、刷不进去时：可能是 Win10 版本不兼容，换成 Win7 系统再试；或去 <https://www.techpowerup.com/download/bios-flashing/> 下载其他版本的 `atiflash` 测试（不同版本兼容性不同）。
 
@@ -139,9 +139,9 @@ amdvbflashWin.exe -p -f 0 <新BIOS文件名.rom>
 
 常见报错：
 
-- “`Adapter not found`” → 没用管理员权限，或者没先跑 `AMDVBFlashDriverInstaller.exe`。
-- 刷完黑屏、风扇全速 → BIOS 和卡不匹配，用核显亮机后刷回原备份（命令同上，文件换成 `xxx_original.rom`）。
-- 提示 “`ROM not unlocked`” → 再执行一次 `-unlockrom 0`。
+1. “`Adapter not found`” → 没用管理员权限，或者没先跑 `AMDVBFlashDriverInstaller.exe`。
+2. 刷完黑屏、风扇全速 → BIOS 和卡不匹配，用核显亮机后刷回原备份（命令同上，文件换成 `xxx_original.rom`）。
+3. 提示 “`ROM not unlocked`” → 再执行一次 `-unlockrom 0`。
 
 ## 6. 疑难杂症
 
@@ -169,11 +169,11 @@ amdvbflashWin.exe -p -f 0 <新BIOS文件名.rom>
 
 ## 7. 配套工具说明
 
-- `ASROCK 300SeriesBIOS`：华擎 300 系主板的官方 BIOS 合集。老显卡加 UEFI 后，如果主板太老不认，需要先升级主板 BIOS；文件名里的（P6.71）这类就是版本号，只刷你自己主板型号的。
-- `Rufus`：做 DOS/UEFI 启动 U 盘，救砖和盲刷时用。
-- `AIDA64`：看显卡型号、显存、烤机稳定性。
-- `Python`：`GOPupd` 的运行环境，装的时候一定勾 `Add to PATH`。
-- `GPU-Z`：备份/验证 BIOS 的核心工具，全程都要用。
+1. `ASROCK 300SeriesBIOS`：华擎 300 系主板的官方 BIOS 合集。老显卡加 UEFI 后，如果主板太老不认，需要先升级主板 BIOS；文件名里的（P6.71）这类就是版本号，只刷你自己主板型号的。
+2. `Rufus`：做 DOS/UEFI 启动 U 盘，救砖和盲刷时用。
+3. `AIDA64`：看显卡型号、显存、烤机稳定性。
+4. `Python`：`GOPupd` 的运行环境，装的时候一定勾 `Add to PATH`。
+5. `GPU-Z`：备份/验证 BIOS 的核心工具，全程都要用。
 
 ## 8. 常见问题
 

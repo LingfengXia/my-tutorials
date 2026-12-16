@@ -68,7 +68,7 @@ pip install colorama
 
 ### 4.1 GOP 微码添加
 
-把前文“通用准备”部分导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
+把「1. 通用准备」导出的 `xxx_original.rom` 复制到 `GOP更新工具` 文件夹里（和 `GOPupd.bat` 放同一层）。
 
 回到 `GOP更新工具` 文件夹，把 `xxx_original.rom` 拖到 `GOPupd.bat` 上松手，会弹出命令行窗口。
 
@@ -88,7 +88,7 @@ pip install colorama
 
 有的版本直接显示 “`UEFI`” 打勾。
 
-这一步能过，说明微码加成功了；没变化就是没加上，重做 前文“添加GOP微码”步骤。
+这一步能过，说明微码加成功了；没变化就是没加上，重做「4.1 GOP 微码添加」步骤。
 
 ### 4.3 BIOS 刷写
 
@@ -138,7 +138,7 @@ A 卡的流程和 N 卡类似，但工具链不同：用 `GOP更新工具` 处�
 
 ### 5.1 原 BIOS 导出
 
-打开 `GPU-Z` → 保存显卡 BIOS 为 `xxx_original.rom`（同前文“通用准备”部分）。
+打开 `GPU-Z` → 保存显卡 BIOS 为 `xxx_original.rom`（同「1. 通用准备」）。
 
 ### 5.2 UEFI BIOS 生成
 

@@ -37,7 +37,7 @@ GOP 更新工具（`GOPupd.bat`）依赖 Python 运行。
 1. 先检测是否已装：打开命令提示符，输入 `python --version`。
    - 能出版本号 → 已经装好了，直接跳到 [3. GOP 环境依赖](#3-gop-环境依赖colorama)。
    - 提示“不是内部或外部命令” → 没装，继续下一步。
-2. 安装：运行 Python 目录里的安装包（`python-3.9.x-amd64.exe`），务必勾选 “`Add Python 3.9 to PATH`”，再点 `Install Now`。
+2. 安装：运行 Python 目录里的安装包（`python-3.9.x-amd64.exe`），务必勾选 `Add Python 3.9 to PATH`，再点 `Install Now`。
 3. 装完检测：重新打开命令提示符，输入 `python --version`，能出版本号即成功。
 
 ## 3. GOP 环境依赖（colorama）
@@ -62,7 +62,7 @@ pip install colorama
 
 ### 4.2 验证新 BIOS
 
-用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：“`BIOS Version`” 旁边会多出 UEFI 相关标识，有的版本直接显示 “`UEFI`” 打勾。
+用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：`BIOS Version` 旁边会多出 UEFI 相关标识，有的版本直接显示 `UEFI` 打勾。
 
 这一步能过，说明微码加成功了；没变化就是没加上，重做 [4.1 添加 GOP 微码](#41-添加-gop-微码) 步骤。
 
@@ -84,7 +84,7 @@ nvflash64 -6 <new.rom>
 
 > 写保护关不掉、刷不进去时：可能是 Win10 版本不兼容，换成 Win7 系统再试；或去 <https://www.techpowerup.com/download/bios-flashing/> 下载其他版本的 `nvflash` 测试（不同版本兼容性不同）。
 
-出现 “`Reboot required`” 之类提示 → 重启电脑。
+出现 `Reboot required` 之类提示 → 重启电脑。
 
 ### 4.4 刷写结果验证
 
@@ -92,8 +92,8 @@ nvflash64 -6 <new.rom>
 
 常见报错：
 
-1. “`No NVIDIA display adapters found`” → 没管理员权限，或者显卡被驱动占用，进安全模式再刷。
-2. “`Invalid firmware image`” → rom 文件不对（型号/容量不匹配），换回自己的原 BIOS 重做。
+1. `No NVIDIA display adapters found` → 没管理员权限，或者显卡被驱动占用，进安全模式再刷。
+2. `Invalid firmware image` → rom 文件不对（型号/容量不匹配），换回自己的原 BIOS 重做。
 
 > 刷到一半报错 → 千万别重启，重新执行一次刷写命令。
 
@@ -107,11 +107,11 @@ A 卡的流程和 N 卡类似，但工具链不同：用 `GOP更新工具` 处�
 
 ### 5.2 验证新 BIOS
 
-用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：“`BIOS Version`” 旁边会多出 UEFI 相关标识，有的版本直接显示 “`UEFI`” 打勾。这一步能过，说明微码加成功了；没变化就是没加上，重做 [5.1 添加 GOP 微码](#51-添加-gop-微码) 步骤。
+用 `GPU-Z` 打开新生成的 rom（`GPU-Z` 右上角可以打开文件）：`BIOS Version` 旁边会多出 UEFI 相关标识，有的版本直接显示 `UEFI` 打勾。这一步能过，说明微码加成功了；没变化就是没加上，重做 [5.1 添加 GOP 微码](#51-添加-gop-微码) 步骤。
 
 ### 5.3 BIOS 刷写
 
-把整个 `Atiflash` 文件夹复制到 C 盘根目录，即 `C:\Atiflash`（路径不要带中文）。双击运行 `AMDVBFlashDriverInstaller.exe` 安装驱动，安装时会有风险提示，选“`仍然安装/忽略`”。右键“`以管理员身份运行`”命令提示符，依次输入：
+把整个 `Atiflash` 文件夹复制到 C 盘根目录，即 `C:\Atiflash`（路径不要带中文）。双击运行 `AMDVBFlashDriverInstaller.exe` 安装驱动，安装时会有风险提示，选`仍然安装/忽略`。右键`以管理员身份运行`命令提示符，依次输入：
 
 ```
 cd /
@@ -139,9 +139,9 @@ amdvbflashWin.exe -p -f 0 <新BIOS文件名.rom>
 
 常见报错：
 
-1. “`Adapter not found`” → 没用管理员权限，或者没先跑 `AMDVBFlashDriverInstaller.exe`。
+1. `Adapter not found` → 没用管理员权限，或者没先跑 `AMDVBFlashDriverInstaller.exe`。
 2. 刷完黑屏、风扇全速 → BIOS 和卡不匹配，用核显亮机后刷回原备份（命令同上，文件换成 `xxx_original.rom`）。
-3. 提示 “`ROM not unlocked`” → 再执行一次 `-unlockrom 0`。
+3. 提示 `ROM not unlocked` → 再执行一次 `-unlockrom 0`。
 
 ## 6. 疑难杂症
 

@@ -11,7 +11,7 @@
 ### 1.1 下载（三种方式任选其一）
 
 1. 官网（推荐，版本最新）：<https://www.msi.com/Landing/afterburner>
-2. 视频网盘：BV1gM411S7ZN 视频简介里的蓝奏云链接（含汉化包）。
+2. 视频网盘（蓝奏云）：微星小飞机 <https://wwiz.lanzouw.com/iRRrL0ixx4ze> 密码：`fb5q`；汉化包 <https://wwiz.lanzouw.com/iS2A30ixx50f> 密码：`8wam`。
 3. 现成安装包（夸克网盘 <https://pan.quark.cn/s/ccf2a2ff52b0?pwd=CNb6>  提取码：`CNb6`），文件名：`MSIAfterburnerInstaller465.exe`（4.6.5 安装程序）、`MSIAfterburnerSetup2023.04.zip`（2023.04 打包版）、`小飞机汉化包.zip`（配套汉化包）。
 
 > 注意安装/解压路径要全英文，例如 `D:\Tools\Afterburner`，中文路径容易导致安装或汉化失败。

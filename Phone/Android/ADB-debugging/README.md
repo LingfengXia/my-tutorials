@@ -53,11 +53,11 @@ ADB（Android Debug Bridge）是安卓官方的调试通道。在手机未解锁
 
 以下组件属于红线，任何情况下都不要卸载：
 
-- `com.miui.packageinstaller`（应用包安装程序）
-- `com.android.webview`（WebView）
-- `com.miui.securitycenter`（手机管家）
-- `com.miui.home`（桌面）
-- `com.android.settings`（设置）
+1. `com.miui.packageinstaller`（应用包安装程序）
+2. `com.android.webview`（WebView）
+3. `com.miui.securitycenter`（手机管家）
+4. `com.miui.home`（桌面）
+5. `com.android.settings`（设置）
 
 误删会导致无法安装应用、桌面崩溃或无法开机。
 
